@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <!-- Bài tập:
+1. Quản lý Sản phẩm
+Yêu cầu:
+Tạo form nhập thông tin sản phẩm:
+- Tên sản phẩm (text)
+- Giá (number)
+- Nút Thêm sản phẩm: Khi nhấn sẽ thêm sản phẩm vào table hiển thị danh sách sản phẩm
+Table hiển thị sản phẩm:
+- Cột: STT, Tên, Giá, Hành động
+- Hàng sản phẩm có nút Xóa để xóa sản phẩm -->
+
+    <!-- Bước 1: Tạo giao diện HTML: form (input tên sản phẩm, input giá, button submit), table (header và Tbody)
+Bước 2: Viết JS
+Bước 3: Test xem đã chạy đúng chưa -->
+
+    <h1>Quản lý sản phẩm</h1>
+    <!-- Form  -->
+    <form id="productForm">
+        <label for="productName">Tên sản phẩm</label>
+        <input name="productName" id="productName" type="text" placeholder="Nhập giá trị" required />
+        <label for="price">Giá</label>
+        <input name="price" id="price" type="number" placeholder="Nhập giá trị" required />
+
+        <button type="submit">Thêm sản phẩm</button>
+    </form>
+
+    <!-- Table  -->
+    <table>
+        <thead>
+            <tr>
+                <th>STT</th>
+                <th>Tên sản phẩm</th>
+                <th>Giá</th>
+                <th>Hành động</th>
+            </tr>
+        </thead>
+        <tbody id="productList">
+            <!-- Dữ liệu sản phẩm sẽ được thêm vào đây -->
+        </tbody>
+    </table>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
