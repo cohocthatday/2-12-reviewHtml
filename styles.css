@@ -10,3 +10,14 @@ h1 {
   text-align: center;
   color: #333;
 }
+table,
+th,
+td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+th {
+  background-color: #04aa6d;
+  padding: 8px;
+  text-align: left;
+}
